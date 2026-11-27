@@ -6,4 +6,4 @@ VERSION_CODENAME=trixie
 ID=lernstick
 HOME_URL="https://lernstick.ch"
 SUPPORT_URL="https://lernstick.ch"
-BUG_REPORT_URL="https://https://github.com/Lernstick/lernstickAdvanced/issues"
+BUG_REPORT_URL="https://github.com/Lernstick/lernstick-issues/issues/"
